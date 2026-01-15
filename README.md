@@ -1,3 +1,12 @@
+## 🤝 Se este projeto te ajudou de alguma forma e você quiser apoiar o desenvolvimento, considere fazer uma doação via Pix:
+
+**Chave Pix:** `8af2a30e-41c1-409a-8a35-b7a8a864b985`  
+**Titular:** Janderson Aparecido da Silva
+
+<p align="center">
+  <img src="https://github.com/janderson-silva/Docs/blob/main/Pix/qrcode-pix.png" alt="QR Code Pix para doação" width="250">
+</p>
+
 # StringHelper - Classe Helper para String em Delphi
 
 Uma biblioteca completa de extensões para o tipo `String` em Delphi, fornecendo mais de 60 métodos úteis para manipulação, validação, formatação e conversão de strings.
